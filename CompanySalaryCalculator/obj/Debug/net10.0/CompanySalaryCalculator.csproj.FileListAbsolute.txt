@@ -1,0 +1,14 @@
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/bin/Debug/net10.0/CompanySalaryCalculator
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/bin/Debug/net10.0/CompanySalaryCalculator.deps.json
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/bin/Debug/net10.0/CompanySalaryCalculator.runtimeconfig.json
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/bin/Debug/net10.0/CompanySalaryCalculator.dll
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/bin/Debug/net10.0/CompanySalaryCalculator.pdb
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/obj/Debug/net10.0/CompanySalaryCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/obj/Debug/net10.0/CompanySalaryCalculator.AssemblyInfoInputs.cache
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/obj/Debug/net10.0/CompanySalaryCalculator.AssemblyInfo.cs
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/obj/Debug/net10.0/CompanySalaryCalculator.csproj.CoreCompileInputs.cache
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/obj/Debug/net10.0/CompanySalaryCalculator.dll
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/obj/Debug/net10.0/refint/CompanySalaryCalculator.dll
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/obj/Debug/net10.0/CompanySalaryCalculator.pdb
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/obj/Debug/net10.0/CompanySalaryCalculator.genruntimeconfig.cache
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Company/CompanySalaryCalculator/obj/Debug/net10.0/ref/CompanySalaryCalculator.dll
